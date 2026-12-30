@@ -47,10 +47,10 @@ Work in progress — notes get added as I work through each topic.
 
 | Topic | Status |
 | --- | --- |
-| [Big O](01-big-o/README.md) | 🟨 In progress |
-| [Classes & Pointers](02-classes-and-pointers/README.md) | ⬜ Not started |
-| [Linked Lists](03-linked-lists/README.md) | ⬜ Not started |
-| [Doubly Linked Lists](04-doubly-linked-lists/README.md) | ⬜ Not started |
+| [Big O](01-big-o/README.md) | ✅ Done |
+| [Classes & Pointers](02-classes-and-pointers/README.md) | ✅ Done |
+| [Linked Lists](03-linked-lists/README.md) | ✅ Done |
+| [Doubly Linked Lists](04-doubly-linked-lists/README.md) | 🟨 In progress |
 | [Stacks & Queues](05-stacks-and-queues/README.md) | ⬜ Not started |
 | [Trees](06-trees/README.md) | ⬜ Not started |
 | [Hash Tables](07-hash-tables/README.md) | ⬜ Not started |
